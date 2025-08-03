@@ -1,0 +1,59 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0077b6, #ff6700); /* Sea blue to deep orange */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  color: #fff;
+}
+
+/* Main Container */
+.container {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  padding: 30px 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Heading */
+.container h1 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #0077b6;
+}
+
+/* Chart Canvas */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
